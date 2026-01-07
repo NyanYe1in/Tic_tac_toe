@@ -1,25 +1,26 @@
 #main
 def main():
     user_input = input()
-    display()
+    display(0,1)
     user_entry(user_input)
 
-def display():
+def user_entry(user_input):
+    ...
+def display(row,column):
     board = [
-        ["1","2","3"],
-        ["4","5","6"],
-        ["7","8","9"],
+        [" "," "," "],
+        [" "," "," "],
+        [" "," "," "],
     ]
+    board[row][column] = " "
     size = 3
     for i in range(size):
         print(f" {board[i][0]} | {board[i][1]} | {board[i][2]}")
-        print(i)
         if i <= 1:
             print(" --+---+--")
         else:
             print("")
 #user entry
-def user_entry(user_input):
     ...
 
 #ai
