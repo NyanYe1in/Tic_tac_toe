@@ -12,12 +12,11 @@ class Display():
         ]
 
         for i in range(3):
-            print(f"{board[i][0]} | {board[i][1]} | {board[i][2]}")
+            print(f" {board[i][0]} | {board[i][1]} | {board[i][2]} ")
             if i <= 1:
-                print("--+---+--")
+                print(" --+---+--")
             else:
                 print()
-            print()
 
-display = Display()
+display = Display(0,1)
 display.display()
