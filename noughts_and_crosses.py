@@ -1,8 +1,13 @@
 #main
+choices = ["X","O"]
 def main():
+    print("Welcome to TIC TAC TOE")
+    print("Choose O or X")
+    user_choice = input(" O X")
+    print("Choose First or last")
     user_input = input()
     display(0,1)
-    user_entry(user_input)
+    user_entry(user_choice,user_input)
 
 def user_entry(user_input):
     ...
