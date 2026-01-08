@@ -1,4 +1,4 @@
-from display import Display
+from display import Display,check_win
 from control import Control
 
 class Tic_Tac_Toe:
@@ -7,7 +7,8 @@ class Tic_Tac_Toe:
         self.display = Display()
         self.player = "X"
         self.running = True
-    
+            
+
     def play(self):
 
         while self.running:
@@ -22,12 +23,22 @@ class Tic_Tac_Toe:
                 
                 if self.display.board[row][column] == " ":
                     self.display.board[row][column] = self.player
-                    self.player = "O" if self.player == "X" else "X"
+                    winner = check_win(self.display.board)
+
+                    if winner:
+                        self.display.display_func()
+                        print("You won!")
+                        self.running = False
+                    else:
+                        self.player = "O" if self.player == "X" else "X"
+                    
                 else:
                     print("Occupied")
             else:
                 print("Please input 1-9")
-
+                
+            
+            
             
 
 def main():
