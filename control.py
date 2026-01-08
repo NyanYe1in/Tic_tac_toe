@@ -1,7 +1,7 @@
 
 class Control:
     def __init__(self,user_input):
-        self.input = user_input
+        self.user_input = user_input
         self.map = {
              "1":(0,0), "2":(0,1), "3":(0,2),
              "4":(0,0), "5":(0,1), "6":(0,2),
