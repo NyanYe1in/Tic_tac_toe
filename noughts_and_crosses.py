@@ -1,8 +1,38 @@
+from display import Display
+from control import Control
+
 class Tic_Tac_Toe:
-    ...
+    
+    def __init__(self):
+        self.display = Display()
+        self.player = "X"
+        self.running = True
+    
+    def play(self):
+
+        while self.running:
+            self.display.display_func()
+            choice = input("choice")
+            if choice.lower() == "q":
+                break
+                
+            self.ctrl = Control(choice)
+            row,column = self.ctrl.changer()
+            if row is not None:
+                
+                if self.display.board[row][column] == " ":
+                    self.display.board[row][column] = self.player
+                    self.player = "O" if self.player == "X" else "X"
+                else:
+                    print("Occupied")
+            else:
+                print("Please input 1-9")
+
+            
 
 def main():
-    ...
+    game = Tic_Tac_Toe()
+    game.play()
 
 
 
