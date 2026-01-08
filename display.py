@@ -1,20 +1,27 @@
+from control import Control
 class Display():
-    board = [
+    
+
+    def __init__(self):
+
+        self.board = [
         [" "," "," "],
         [" "," "," "],
         [" "," "," "],
         ]
-
-    def __init__(self,row,column):
-        self.row = row
-        self.column = column
     
-    def display(self):
+    def display_func(self):
 
 
         for i in range(3):
-            print(f" {board[i][0]} | {board[i][1]} | {board[i][2]} ")
+            print(f" {self.board[i][0]} | {self.board[i][1]} | {self.board[i][2]} ")
             if i <= 1:
                 print(" --+---+--")
             else:
                 print()
+choice = input("choice")
+ctrl = Control(choice)
+row,column = ctrl.changer()
+display = Display()
+display.board[row][column] = "X"
+display.display_func()
