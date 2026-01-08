@@ -1,15 +1,16 @@
 class Display():
+    board = [
+        [" "," "," "],
+        [" "," "," "],
+        [" "," "," "],
+        ]
 
     def __init__(self,row,column):
         self.row = row
         self.column = column
     
     def display(self):
-        board = [
-        [" "," "," "],
-        [" "," "," "],
-        [" "," "," "],
-        ]
+
 
         for i in range(3):
             print(f" {board[i][0]} | {board[i][1]} | {board[i][2]} ")
@@ -17,6 +18,3 @@ class Display():
                 print(" --+---+--")
             else:
                 print()
-
-display = Display(0,1)
-display.display()
