@@ -19,9 +19,3 @@ class Display():
                 print(" --+---+--")
             else:
                 print()
-choice = input("choice")
-ctrl = Control(choice)
-row,column = ctrl.changer()
-display = Display()
-display.board[row][column] = "X"
-display.display_func()
