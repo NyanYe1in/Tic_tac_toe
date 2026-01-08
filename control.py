@@ -29,7 +29,14 @@ class Control:
             else:
                  raise ValueError
         except ValueError:
-             print("Error")        
-control = Control().select()
-a,b = control.split(",")
-print(a,b)
+             print("Error")     
+
+def changer():              
+    control = Control().select()
+    a,b = control.split(",")
+    a = int(a)
+    b = int(b)
+    return a and b
+
+
+print(changer())
