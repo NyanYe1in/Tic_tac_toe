@@ -1,7 +1,7 @@
 
 class Control:
-    def __init__(self,input):
-        self.input = input
+    def __init__(self):
+        self.input = input("input")
         
     
     def select(self):
